@@ -7,7 +7,7 @@ I work on data platforms, and lately on how AI can use company data safely.
 ### [Hallmark](https://github.com/aakhavan/hallmark): an agent that builds a data warehouse you can trust
 Give it raw tables. It designs and builds a tested dbt warehouse, a person approves each step, and business users get answers only from KPIs that somebody has certified. When the data can't back up an answer, it says so instead of guessing.
 
-*Try it:* three commands with Docker, no API key needed.
+[Try it in three commands](https://github.com/aakhavan/hallmark#try-it-in-3-commands). You only need Docker, no API key.
 
 ## Machine learning
 
