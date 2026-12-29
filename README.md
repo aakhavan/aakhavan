@@ -1,4 +1,4 @@
-# Hi, I'm [Amir](https://www.linkedin.com/in/amir-akhavan-40217684)
+Hi, I'm [Amir](https://www.linkedin.com/in/amir-akhavan-40217684)
 
 I work on data platforms, and lately on how AI can use company data safely.
 
