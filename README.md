@@ -14,7 +14,7 @@ Give it raw tables. It designs and builds a tested dbt warehouse, a person appro
 ### [ml-platform-golden-path](https://github.com/aakhavan/ml-platform-golden-path): my MLOps route
 The way a model goes from training to release: every version is tracked, has to beat the live one to replace it, goes out through git, and is watched for drift.
 
-- **[Late-delivery forecasting](https://github.com/aakhavan/ml-platform-golden-path):** which orders of an online shop will arrive late? The first model on this route.
+- **[Late-delivery forecasting](https://github.com/aakhavan/ml-platform-golden-path/tree/main/models/late_delivery):** which orders of an online shop will arrive late? The first model on this route.
 - **[Customer matching](https://github.com/aakhavan/customer-matching):** gives every customer one stable ID, for an online shop or a gaming app. It runs on DuckDB, fully separate from the company's warehouse, and every match comes with a reason you can read.
 
 ## Platforms
